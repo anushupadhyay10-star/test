@@ -3,7 +3,7 @@
 This repository contains a complete training pipeline (`train.py`) that trains and exports six different recommendation system algorithms using the MovieLens dataset. The saved model artifacts are saved under the `models/` directory for downstream inference or UI integration (e.g., Streamlit).
 
 ---
-
+## To access the data kindly follow the link: https://docs.google.com/spreadsheets/d/194Ajh1awdFCBYBKyji4WpG9qhSKsTyS7/edit?usp=drive_link&ouid=105494567671032647085&rtpof=true&sd=true
 ## 📌 Features & Algorithms Trained
 
 1. **Popularity-Based Filtering:** Generates movie statistics (average rating, total counts) for quick baseline recommendations.
